@@ -1,0 +1,7 @@
+opencv-python
+pyautogui
+pillow
+google-genai
+python-dotenv
+firebase-admin
+pyttsx3

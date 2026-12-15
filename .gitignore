@@ -1,3 +1,10 @@
 venv
 .env
 creds.json
+.venv/
+__pycache__/
+calibration.jpg
+curr.png
+prev.png
+screenshot.png
+previous_assessment.json
