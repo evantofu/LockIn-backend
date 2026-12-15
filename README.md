@@ -12,7 +12,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Enable email/password sign-in and Firestore in the web app's Firebase test project. Put its service account file in `creds.json` and a reference photo in `calibration.jpg`. Set these variables in a local `.env` file.
+Enable email/password sign-in and Firestore in the web app's Firebase test project. Put its service account file in `creds.json` and save your own reference photo as `calibration.jpg` in the repository root. Use the lowercase filename on case-sensitive systems. Set these variables in a local `.env` file.
 
 ```dotenv
 FIREBASE_WEB_API_KEY=your-firebase-web-api-key

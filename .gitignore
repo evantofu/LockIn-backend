@@ -3,7 +3,8 @@ venv
 creds.json
 .venv/
 __pycache__/
-calibration.jpg
+[Cc]alibration.jpg
+face.png
 curr.png
 prev.png
 screenshot.png
